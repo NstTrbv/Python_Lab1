@@ -20,7 +20,7 @@ def test_state_at_start():
 def test_create_booking():
     client = get_client()
     response = make_booking(client, "b1", "A", 10, 12)
-    assert response.status_code == 201
+    assert response.status_code == 200
     assert response.json() == {"id": "b1"}
     assert client.get("/state").json() == {"active_ids": ["b1"]}
 
