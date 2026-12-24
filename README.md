@@ -67,5 +67,5 @@ curl -i $URL/state
 
 ## GitHub Actions
 
-- [запуск с ошибкой](вставить_ссылку)
-- [запуск после исправления](вставить_ссылку)
+- [запуск с ошибкой](https://github.com/NstTrbv/Python_Lab1/actions/runs/51680602505)
+- [запуск после исправления](https://github.com/NstTrbv/Python_Lab1/actions/runs/51681191097)
